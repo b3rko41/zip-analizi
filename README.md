@@ -16,17 +16,17 @@ Arşiv içerisindeki kayıtlar ardışık olarak sıralanmış; alt dizin içeri
 
 ```text
 +-----------------------------------------------------------------------------+
-| 1. Local File Headers + Dosya Verileri (6 Sıralı Kayıt)                    |
-|    [1] Kastamonu Hakkında 1.txt           |  0 B    ->     2 B          |
-|    [2] Kastamonu šniversitesi Hakknda.txt |  1536 B ->   695 B          |
-|    [3] 9/Kastamonu Hakknda 2.txt           |  0 B    ->     0 B          |
-|    [4] 9/Kastamonu šniversitesi.jpg       |  57970 B-> 44695 B          |
-|    [5] CISCO.png                           |  7943 B ->  7419 B          |
-|    [6] Kastamonu Hakknda 1.txt           |  6 B    ->     6 B          |
+| 1. Local File Headers + Dosya Verileri (6 Sıralı Kayıt)                     |
+|    [1] Kastamonu Hakkında 1.txt           |  0 B    ->     2 B              |
+|    [2] Kastamonu šniversitesi Hakknda.txt |  1536 B ->   695 B              |
+|    [3] 9/Kastamonu Hakknda 2.txt           |  0 B    ->     0 B             |
+|    [4] 9/Kastamonu šniversitesi.jpg       |  57970 B-> 44695 B              |
+|    [5] CISCO.png                           |  7943 B ->  7419 B             |
+|    [6] Kastamonu Hakknda 1.txt           |  6 B    ->     6 B               |
 +-----------------------------------------------------------------------------+
-| 2. Central Directory (6 girişin meta verileri ve dizin kayıtları)            |
+| 2. Central Directory (6 girişin meta verileri ve dizin kayıtları)           |
 +-----------------------------------------------------------------------------+
-| 3. End of Central Directory Record - EOCD (Giriş sayısı ve dizin konumu)   |
+| 3. End of Central Directory Record - EOCD (Giriş sayısı ve dizin konumu)    |
 +-----------------------------------------------------------------------------+
 ```
 ---
